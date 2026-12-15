@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1797351815 source:c:\users\stefan armeanca\desktop\facultate\c\mycypher\main.c
+	<stdio.h>
+	<stdlib.h>
+	"alphabetCypher.h"
+
+1797351829 c:\users\stefan armeanca\desktop\facultate\c\mycypher\alphabetcypher.h
+
