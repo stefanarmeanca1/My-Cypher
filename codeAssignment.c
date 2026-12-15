@@ -1,4 +1,4 @@
-#include "alphabetCypher.h"
+#include "codeAssignment.h"
 
 void assignCodeToNumbers(Number numberCypher[])
 {
@@ -10,7 +10,7 @@ void assignCodeToNumbers(Number numberCypher[])
     }
 }
 
-void assignCoddeToLetters(Letter letterCypher[])
+void assignCodeToLetters(Letter letterCypher[])
 {
     char alphabet[] = "abcdefghijklmnopqrstuvwxyz";
     int k = 1;
@@ -29,3 +29,5 @@ void assignCoddeToLetters(Letter letterCypher[])
         }
     }
 }
+
+

@@ -31,11 +31,18 @@
 		<Compiler>
 			<Add option="-Wall" />
 		</Compiler>
-		<Unit filename="alphabetCypher.c">
+		<Unit filename="codeAssignment.c">
 			<Option compilerVar="CC" />
 			<Option target="&lt;{~None~}&gt;" />
 		</Unit>
-		<Unit filename="alphabetCypher.h">
+		<Unit filename="codeAssignment.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="encoder.c">
+			<Option compilerVar="CC" />
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="encoder.h">
 			<Option target="&lt;{~None~}&gt;" />
 		</Unit>
 		<Unit filename="main.c">

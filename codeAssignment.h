@@ -1,9 +1,10 @@
-#ifndef ALPHABET_CYPHER_H
-#define ALPHABET_CYPHER_H
+#ifndef CODE_ASSIGNMENT_H
+#define CODE_ASSIGNMENT_H
 
 #include <stdio.h>
 #include <stdint.h>
 #include <math.h>
+#include <string.h>
 
 typedef struct
 {
@@ -13,11 +14,11 @@ typedef struct
 
 typedef struct
 {
-    int number;
+    uint64_t number;
     char letterCode;
 }Number;
 
 void assignCodeToNumbers(Number numberCypher[]);
-void assignCoddeToLetters(Letter letterCypher[]);
+void assignCodeToLetters(Letter letterCypher[]);
 
-#endif // ALPHABET_CYPHER_H
+#endif
